@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+    <meta charset="UTF-8">
+    <title> Torneo de videojuegos</title>
+</head>
+<body> 
+    <h1>Registro para torneo de videojuegos</h1>
+    <table border = "8">
+        <tr>
+            <td>Nombre del jugador:</td>
+            <td>
+                <input id="nombre" name="nombre" type="text" requiered minlength="3" maxlength="15">
+            </td>
+        </tr>
+        <tr>
+            <td>Correo electrónico:</td>
+            <td>
+                <input id="correo" name="correo" type="email" requiered>
+            </td>
+        </tr>  
+        <tr>
+            <td>Edad:</td>
+            <td>
+                <input id="edad" name="edad" type="number" requiered minlength="12" maxlength="40">
+            </td>
+        </tr>
+        <tr>
+            <td>Nickname:</td>
+            <td>
+                <input id="nick" name="nick" type="text" requiered pattern="[A-Za-z0-9]">
+            </td>
+        </tr>
+        <tr>
+            <td>Categoría:</td>
+            <td>
+                <label><input type="radio" name="categoria" value="Principiante" required> Principiante
+                <label><input type="radio" name="categoria" value="Intermedio"> Intermedio
+                <label><input type="radio" name="categoria" value="Experto"> Experto
+            </td>
+        </tr>
+        <tr>
+            <td>Juegos favoritos:</td>
+            <td>
+                <label><input type="checkbox" name="juego" value="FIFA"> FIFA
+                <label><input type="checkbox" name="juego" value="LoL"> LoL
+                <label><input type="checkbox" name="juego" value="Minecraft"> Minecraft
+            </td>
+      </tr>
+      <tr>
+            <td>Fecha de inscripción:</td>
+            <td>
+            <input id="fecha" name="fecha" type="date" required min="2025-01-01" max="2025-12-31">
+        </td>
+      </tr>
+            <td>
+                <input type="submit" value ="Enviar">
+                <input type="reset" value = "Restablecer">
+            </td>
+      </tr>
+</body>
